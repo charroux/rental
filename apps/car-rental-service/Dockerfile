@@ -5,7 +5,7 @@ COPY . .
 RUN gradle clean build -x test
 
 # Runtime stage
-FROM eclipse-temurin:17-jre-jammy@sha256:aa6381384f8db99762fa7d0d3c2b5de58874e5f12c96df4c13a1455376ae0ed1
+FROM eclipse-temurin:17-jre-jammy@sha256:c6a5dd70fb24f4e07ef88cbda8efb613a5a649a1af071a41de8eaabd1ee6b5da
 WORKDIR /app
 COPY --from=builder /app/build/libs/*.jar app.jar
 
